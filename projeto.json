@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "nome": "Conversor de unidades",
+  "linguagem": "Java",
+  "descricao": "Converte comprimento, peso, temperatura, volume e velocidade.",
+  "execucao": "python executar.py comprimento km mi 10",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
